@@ -1,10 +1,9 @@
 {
     "author": "deividsonorio",
     "original_author": "deividsonorio",
-    "name": "Agata-Nord-Dark",
+    "name": "Agata-Nord-Light",
     "description": "A light theme inspired by nord colors and vinceliuice's Jasper Theme (https://github.com/vinceliuice/Jasper-gtk-theme)",
-    "author": "deividsonorio",
     "website": "https://github.com/deividsonorio/agata-cinnamon-theme",
     "version": "1.1.1",
-    "license": "MIT"
+    "license": "GPL-3.0"
 }
