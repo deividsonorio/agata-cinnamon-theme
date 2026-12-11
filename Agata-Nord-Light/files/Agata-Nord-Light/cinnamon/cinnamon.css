@@ -1453,7 +1453,6 @@ StScrollBar StButton#vhandle:active, StScrollBar StButton#hhandle:active {
 }
 
 .menu-favorites-box {
-  margin: auto;
   margin-bottom: 6px;
   padding: 6px;
   transition-duration: 300;
@@ -1474,7 +1473,6 @@ StScrollBar StButton#vhandle:active, StScrollBar StButton#hhandle:active {
 }
 
 .menu-places-box {
-  margin: auto;
   padding: 9px;
   border: 1px solid rgba(0, 0, 0, 0);
 }
