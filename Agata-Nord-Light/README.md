@@ -1,5 +1,25 @@
-# Agata-Nord-Light
+## Agata-Nord-Light
 
-Cinnamon theme component of Agata GTK Theme.
+A light theme inspired by the [Nord](https://www.nordtheme.com/) color palette,
+based on [vinceliuice's Jasper GTK theme](https://github.com/vinceliuice/Jasper-gtk-theme).
 
-The files under files/Agata-Nord-Light/ are the theme files installed by Cinnamon.
+This is a complete, self-contained theme package. It includes the Cinnamon theme
+along with matching GTK2, GTK3, GTK4 and Metacity themes.
+
+## Installation
+
+Install it from [Cinnamon Spices](https://cinnamon-spices.linuxmint.com/themes)
+using Cinnamon's Themes module, or download it from the same page and extract
+the archive into your `~/.themes` directory.
+
+Then select `Agata-Nord-Light` as the Desktop, Controls and Window Borders theme
+in the Cinnamon Themes module.
+
+## Credits
+
+Based on [Jasper GTK theme](https://github.com/vinceliuice/Jasper-gtk-theme)
+by vinceliuice.
+
+## License
+
+Distributed under the terms of the GPL-3.0 license. See [COPYING](COPYING).
