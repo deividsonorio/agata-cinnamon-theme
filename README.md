@@ -1,4 +1,5 @@
 # Agata Cinnamon Theme
+v1.1.4
 
 Cinnamon themes inspired by the [Nord](https://www.nordtheme.com/) color palette
 and based on [vinceliuice's Jasper GTK theme](https://github.com/vinceliuice/Jasper-gtk-theme).
