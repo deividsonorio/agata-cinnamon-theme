@@ -1,4 +1,5 @@
 ## Agata-Nord-Dark
+v1.1.4
 
 A dark theme inspired by the Nord color palette, based on vinceliuice's Jasper
 GTK theme (https://github.com/vinceliuice/Jasper-gtk-theme).
