@@ -2481,12 +2481,12 @@ StScrollBar StButton#vhandle:active, StScrollBar StButton#hhandle:active {
   color: #2E3440;
 }
 
-/* Agata Cinnamon — appmenu base geometry reconstructed from Soul-Dark */
+/* Agata Cinnamon — appmenu base geometry reconstructed */
 .appmenu-background .popup-menu-content {
   padding: 0;
 }
 
-/* Same common box geometry as Soul-Dark. */
+/* common box geometry */
 .appmenu-category-button-greyed,
 .appmenu-category-button-selected,
 .appmenu-category-button,
