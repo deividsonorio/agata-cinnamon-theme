@@ -1,5 +1,5 @@
 ## Agata-Nord-Light
-v1.1.4
+v1.1.5
 
 A light theme inspired by the [Nord](https://www.nordtheme.com/) color palette,
 based on [vinceliuice's Jasper GTK theme](https://github.com/vinceliuice/Jasper-gtk-theme).
@@ -15,6 +15,12 @@ the archive into your `~/.themes` directory.
 
 Then select `Agata-Nord-Light` as the Desktop, Controls and Window Borders theme
 in the Cinnamon Themes module.
+
+## What's New in v1.1.5
+
+- Fix GTK 3 theme parsing errors (e.g. `Theme parsing error: gtk.css: Junk at end of value for background-color` when launching Nemo): remove the unsupported `!important` flag from the dialog button rules.
+- Fix GTK 4 theme parsing errors: replace the GTK 3-only `gtkmix()` color function with the equivalent precomputed colors, and fix the invalid `Opacity()` and `border-radius` values.
+- Fix the color swatch "add color" button selector (`colorswatch#add-color-button`) in the GTK 3 and GTK 4 themes.
 
 ## Credits
 
