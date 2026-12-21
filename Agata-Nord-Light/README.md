@@ -1,5 +1,5 @@
 ## Agata-Nord-Light
-v1.1.5
+v1.1.6
 
 A light theme inspired by the [Nord](https://www.nordtheme.com/) color palette,
 based on [vinceliuice's Jasper GTK theme](https://github.com/vinceliuice/Jasper-gtk-theme).
@@ -15,6 +15,11 @@ the archive into your `~/.themes` directory.
 
 Then select `Agata-Nord-Light` as the Desktop, Controls and Window Borders theme
 in the Cinnamon Themes module.
+
+## What's New in v1.1.6
+
+- Fix the GTK 2 theme in Agata-Nord-Light: it shipped the same GTK 2 files as Agata-Nord-Dark, so GTK 2 applications (e.g. Eclipse/SWT) rendered dark even with the Light theme selected. It now ships a light `gtkrc` color scheme and light-surface GTK 2 assets.
+- Match the GTK 2 theme to the Nord palette in both themes: the `gtkrc` colors follow the GTK 3 theme, and the accent-colored GTK 2 assets (checked checkboxes, radio buttons, active entries and combo boxes) use the Nord accent `#81A1C1`.
 
 ## What's New in v1.1.5
 
