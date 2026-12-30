@@ -1,5 +1,5 @@
 ## Agata-Nord-Light
-v1.1.6
+v1.1.7
 
 A light theme inspired by the Nord color palette, based on vinceliuice's Jasper
 GTK theme (https://github.com/vinceliuice/Jasper-gtk-theme).

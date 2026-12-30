@@ -1,5 +1,5 @@
 ## Agata-Nord-Dark
-v1.1.6
+v1.1.7
 
 A dark theme inspired by the [Nord](https://www.nordtheme.com/) color palette,
 based on [vinceliuice's Jasper GTK theme](https://github.com/vinceliuice/Jasper-gtk-theme).
@@ -15,6 +15,10 @@ the archive into your `~/.themes` directory.
 
 Then select `Agata-Nord-Dark` as the Desktop, Controls and Window Borders theme
 in the Cinnamon Themes module.
+
+## What's New in v1.1.7
+
+- GTK 4: fix hard-to-see header bar buttons in Velocitty. The header bar of Velocitty terminal windows (background, title, buttons and window controls) now follows the terminal palette instead of the theme colors.
 
 ## What's New in v1.1.6
 

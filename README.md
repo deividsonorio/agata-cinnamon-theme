@@ -1,5 +1,5 @@
 # Agata Cinnamon Theme
-v1.1.6
+v1.1.7
 
 Cinnamon themes inspired by the [Nord](https://www.nordtheme.com/) color palette
 and based on [vinceliuice's Jasper GTK theme](https://github.com/vinceliuice/Jasper-gtk-theme).
@@ -18,6 +18,11 @@ Each theme directory follows the Cinnamon Spices layout:
     └── <UUID>/
         └── cinnamon/cinnamon.css
 ```
+
+## What's New in v1.1.7
+
+- Fix unreadable media controls in Agata-Nord-Light: the sound applet player card had a dark gray background with dark text and icons on top of it. It now uses a light Nord surface, including the track information over the album art. The same fix applies to the player selection submenu and to the application menu context menu.
+- GTK 4: fix hard-to-see header bar buttons in Velocitty. The header bar of Velocitty terminal windows (background, title, buttons and window controls) now follows the terminal palette instead of the theme colors.
 
 ## What's New in v1.1.6
 
